@@ -1,0 +1,8 @@
+# Keep media out of git; folders are kept via .gitkeep
+raw/*
+reference/*
+exports/*
+assets/*
+!*/.gitkeep
+edit/
+.env
